@@ -1,3 +1,5 @@
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 <div align="center">
   <img src="./client/public/bituniverse-1024.png" alt="BitUniverse logo" width="88" />
   <h1>BitUniverse</h1>
